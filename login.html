@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shanto Agro - Login</title>
+    <style>
+        body {
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: url(/Ripening-heads-rice-Oryza-sativa.webp);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        main {
+            flex: 1;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header style="background: #2e7d32; color: white; padding: 10px; text-align: center;">
+            <img src="/38192b9c-7e97-47aa-8784-00b58824fd09.jpg" alt="Shanto Agro Logo" style="height: 40px; border-radius: 50%; vertical-align: middle;">
+            <h1 style="text-align: center; color: white; margin: 0;">Shanto Agro</h1>
+            <nav>
+                <a href="index.html" style="color: white; margin: 0 15px; text-decoration: none;">Home</a>
+                <a href="register.html" style="color: white; margin: 0 15px; text-decoration: none;">Register</a>
+                <a href="contact_admin.html" style="color: white; margin: 0 15px; text-decoration: none;">Contact Admin</a>
+            </nav>
+        </header>
+        <div style="max-width: 800px; margin: 50px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+            <h2 style="text-align: center; color: #2e7d32;">Login</h2>
+            <form id="loginForm">
+                <div style="margin-bottom: 15px;">
+                    <label for="emailOrPhone" style="display: block; margin-bottom: 5px;">Email or Phone</label>
+                    <input type="text" id="emailOrPhone" placeholder="Email or Phone" required style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;">
+                </div>
+                <div style="margin-bottom: 15px;">
+                    <label for="password" style="display: block; margin-bottom: 5px;">Password</label>
+                    <div style="position: relative; display: flex; align-items: center;">
+                        <input type="password" id="password" placeholder="Password" required style="width: 100%; padding: 8px 40px 8px 8px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;">
+                        <span style="position: absolute; right: 8px; cursor: pointer; color: #2e7d32; font-size: 14px;" onclick="togglePassword('password')">Show</span>
+                    </div>
+                </div>
+                <button type="submit" style="width: 100%; padding: 10px; background: #2e7d32; color: white; border: none; border-radius: 4px; cursor: pointer;">Login</button>
+            </form>
+            <p><a href="contact_admin.html" style="color: purple; text-decoration: none;">Contact Admin</a> for Password Reset and Other Issues</p>
+        </div>
+    </main>
+    <footer style="background-color: #2a5c40; color: #fff; padding: 30px 0; font-family: Arial, sans-serif;">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between;">
+            <!-- Company Info -->
+            <div style="flex: 1; min-width: 250px; padding: 10px 20px;">
+                <h3 style="color: #f8c537; font-size: 20px; margin-bottom: 15px;">Shanto Agro</h3>
+                <p style="line-height: 1.6; margin-bottom: 15px;">Providing high-quality agricultural products and services to support farmers and sustainable farming.</p>
+                <div>
+                    <a href="#" style="color: #f8c537; margin-right: 10px; text-decoration: none;">Privacy Policy</a>
+                    <a href="#" style="color: #f8c537; text-decoration: none;">Terms of Service</a>
+                </div>
+            </div>
+            <!-- Quick Links -->
+            <div style="flex: 1; min-width: 150px; padding: 10px 20px;">
+                <h3 style="color: #f8c537; font-size: 20px; margin-bottom: 15px;">Quick Links</h3>
+                <ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">
+                    <li><a href="/inventory" style="color: #fff; text-decoration: none;">Products</a></li>
+                    <li><a href="/about" style="color: #fff; text-decoration: none;">About Us</a></li>
+                    <li><a href="/forgot" style="color: #fff; text-decoration: none;">Contact</a></li>
+                </ul>
+            </div>
+            <!-- Contact Info -->
+            <div style="flex: 1; min-width: 250px; padding: 10px 20px;">
+                <h3 style="color: #f8c537; font-size: 20px; margin-bottom: 15px;">Contact Us</h3>
+                <ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">
+                    <li style="display: flex;">
+                        <span style="min-width: 70px; font-weight: bold;">Address:</span>
+                        <span>Kotbari, Cornilla</span>
+                    </li>
+                    <li style="display: flex;">
+                        <span style="min-width: 70px; font-weight: bold;">Phone:</span>
+                        <span>+880 1234 567890</span>
+                    </li>
+                    <li style="display: flex;">
+                        <span style="min-width: 70px; font-weight: bold;">Email:</span>
+                        <span>admin@shantoagro.com</span>
+                    </li>
+                    <li style="display: flex;">
+                        <span style="min-width: 70px; font-weight: bold;">Hours:</span>
+                        <span>Sat-Thr: 8:00 AM – 6:00 PM</span>
+                    </li>
+                </ul>
+            </div>
+            <!-- Social Media -->
+            <div style="flex: 1; min-width: 150px; padding: 10px 20px;">
+                <h3 style="color: #f8c537; font-size: 20px; margin-bottom: 15px;">Follow Us</h3>
+                <div style="display: flex; gap: 10px;">
+                    <a href="#" style="color: #fff; text-decoration: none; background: #f8c537; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">FB</a>
+                    <a href="#" style="color: #fff; text-decoration: none; background: #f8c537; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">IG</a>
+                    <a href="#" style="color: #fff; text-decoration: none; background: #f8c537; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">YT</a>
+                </div>
+            </div>
+        </div>
+        <!-- Copyright -->
+        <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid #3a6c50;">
+            <p style="margin: 0;">© 2025 <strong>Shanto Agro</strong>. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

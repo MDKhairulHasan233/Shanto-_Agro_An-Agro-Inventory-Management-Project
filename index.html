@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shanto Agro - Welcome</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Ensure the page takes up at least the full viewport height */
+        html, body {
+            height: 100%;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Main content takes up available space */
+        .container {
+            flex: 1 0 auto;
+        }
+
+        /* Footer styles */
+        footer {
+            flex-shrink: 0;
+            background-color: #2a5c40;
+            color: #fff;
+            padding: 30px 0;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
+        .footer-section {
+            flex: 1;
+            min-width: 150px;
+            padding: 10px 20px;
+        }
+
+        .footer-section h3 {
+            color: #f8c537;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .footer-section p, .footer-section ul {
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-section a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .footer-section a.yellow {
+            color: #f8c537;
+            margin-right: 10px;
+        }
+
+        .footer-section .social-links {
+            display: flex;
+            gap: 10px;
+        }
+
+        .footer-section .social-links a {
+            color: #fff;
+            text-decoration: none;
+            background: #f8c537;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #3a6c50;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <img src="/38192b9c-7e97-47aa-8784-00b58824fd09.jpg" alt="Shanto Agro Logo">
+        <h1>Shanto Agro</h1>
+        <nav>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="contact_admin.html">Contact Admin</a>
+        </nav>
+    </header>
+    <div class="container">
+        <h2>Welcome to Shanto Agro</h2>
+        <p>Welcome to the Shanto Agro Inventory Management System. Please login or register to access the system.</p>
+    </div>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Shanto Agro</h3>
+                <p>Providing high-quality agricultural products and services to support farmers and sustainable farming.</p>
+                <div>
+                    <a href="#" class="yellow">Privacy Policy</a>
+                    <a href="#" class="yellow">Terms of Service</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/inventory">Products</a></li>
+                    <li><a href="/about">About Us</a></li>
+                    <li><a href="/forgot">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li style="display: flex;">
+                        <span style="min-width: 70px; font-weight: bold;">Address:</span>
+                        <span>Kotbari, Cornilla</span>
+                    </li>
+                    <li style="display: flex;">
+                        <span style="min-width: 70px; font-weight: bold;">Phone:</span>
+                        <span>+880 1234 567890</span>
+                    </li>
+                    <li style="display: flex;">
+                        <span style="min-width: 70px; font-weight: bold;">Email:</span>
+                        <span>admin@shantoagro.com</span>
+                    </li>
+                    <li style="display: flex;">
+                        <span style="min-width: 70px; font-weight: bold;">Hours:</span>
+                        <span>Sat-Thr: 8:00 AM – 6:00 PM</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#">FB</a>
+                    <a href="#">IG</a>
+                    <a href="#">YT</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2025 <strong>Shanto Agro</strong>. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

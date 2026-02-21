@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shanto Agro - Farmer Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            margin: 0;
+        }
+        main {
+            flex: 1;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header class="header">
+            <img src="/38192b9c-7e97-47aa-8784-00b58824fd09.jpg" alt="Shanto Agro Logo">
+            <h1>Shanto Agro</h1>
+            <nav>
+                <a href="farmer_dashboard.html">Dashboard</a>
+                <a href="add_crop.html">Add Crop</a>
+                <a href="submission_history.html">Submission History</a>
+                <a href="login.html">Logout</a>
+            </nav>
+        </header>
+        <div class="container" id="farmerDashboard">
+            <h2>Farmer Dashboard</h2>
+            <div class="card-container">
+                <div class="card">
+                    <h3>Total Crops Submitted</h3>
+                    <p id="totalCrops">0</p>
+                </div>
+                <div class="card">
+                    <h3>Approved Crops</h3>
+                    <p id="approvedCrops">0</p>
+                </div>
+                <div class="card">
+                    <h3>Pending Crops</h3>
+                    <p id="pendingCrops">0</p>
+                </div>
+            </div>
+            <div class="card-container">
+                <div class="card">
+                    <h3>Total Earnings (৳)</h3>
+                    <p id="totalEarnings">0.00</p>
+                </div>
+                <div class="card">
+                    <h3>Total Quantity Sold (kg)</h3>
+                    <p id="totalQuantitySold">0.00</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer style="background-color: #2a5c40; color: #fff; padding: 30px 0; font-family: Arial, sans-serif;">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between;">
+            <!-- Company Info -->
+            <div style="flex: 1; min-width: 250px; padding: 10px 20px;">
+                <h3 style="color: #f8c537; font-size: 20px; margin-bottom: 15px;">Shanto Agro</h3>
+                <p style="line-height: 1.6; margin-bottom: 15px;">Providing high-quality agricultural products and services to support farmers and sustainable farming.</p>
+                <div>
+                    <a href="#" style="color: #f8c537; margin-right: 10px; text-decoration: none;">Privacy Policy</a>
+                    <a href="#" style="color: #f8c537; text-decoration: none;">Terms of Service</a>
+                </div>
+            </div>
+            <!-- Quick Links -->
+            <div style="flex: 1; min-width: 150px; padding: 10px 20px;">
+                <h3 style="color: #f8c537; font-size: 20px; margin-bottom: 15px;">Quick Links</h3>
+                <ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">
+                    <li><a href="/inventory" style="color: #fff; text-decoration: none;">Products</a></li>
+                    <li><a href="/about" style="color: #fff; text-decoration: none;">About Us</a></li>
+                    <li><a href="/forgot" style="color: #fff; text-decoration: none;">Contact</a></li>
+                </ul>
+            </div>
+            <!-- Contact Info -->
+            <div style="flex: 1; min-width: 250px; padding: 10px 20px;">
+                <h3 style="color: #f8c537; font-size: 20px; margin-bottom: 15px;">Contact Us</h3>
+                <ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">
+                    <li style="display: flex;">
+                        <span style="min-width: 70px; font-weight: bold;">Address:</span>
+                        <span>Kotbari, Cornilla</span>
+                    </li>
+                    <li style="display: flex;">
+                        <span style="min-width: 70px; font-weight: bold;">Phone:</span>
+                        <span>+880 1234 567890</span>
+                    </li>
+                    <li style="display: flex;">
+                        <span style="min-width: 70px; font-weight: bold;">Email:</span>
+                        <span>admin@shantoagro.com</span>
+                    </li>
+                    <li style="display: flex;">
+                        <span style="min-width: 70px; font-weight: bold;">Hours:</span>
+                        <span>Sat-Thr: 8:00 AM – 6:00 PM</span>
+                    </li>
+                </ul>
+            </div>
+            <!-- Social Media -->
+            <div style="flex: 1; min-width: 150px; padding: 10px 20px;">
+                <h3 style="color: #f8c537; font-size: 20px; margin-bottom: 15px;">Follow Us</h3>
+                <div style="display: flex; gap: 10px;">
+                    <a href="#" style="color: #fff; text-decoration: none; background: #f8c537; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">FB</a>
+                    <a href="#" style="color: #fff; text-decoration: none; background: #f8c537; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">IG</a>
+                    <a href="#" style="color: #fff; text-decoration: none; background: #f8c537; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">YT</a>
+                </div>
+            </div>
+        </div>
+        <!-- Copyright -->
+        <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid #3a6c50;">
+            <p style="margin: 0;">© 2025 <strong>Shanto Agro</strong>. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shanto Agro - User Management</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: url('/Ripening-heads-rice-Oryza-sativa.webp') no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        main {
+            flex: 1;
+        }
+        button{background-color:#27a92d ;
+        color:white;}
+        button:hover {
+            background-color: #ff9500;
+            color: black;
+        }
+        a.hover{color: yellow;}
+    </style>
+</head>
+<body>
+    <header style="background: #2e7d32; color: white; padding: 15px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+        <img src="/38192b9c-7e97-47aa-8784-00b58824fd09.jpg" alt="Shanto Agro Logo" style="height: 50px; border-radius: 10px; vertical-align: middle;">
+        <h1 style="margin: 0; display: inline-block; vertical-align: middle; margin-left: 10px;">Shanto Agro</h1>
+        <nav style="margin-top: 10px;">
+            <a href="admin_dashboard.html" style="color: white; margin: 0 20px; text-decoration: none; font-weight: none;">Dashboard</a>
+            <a href="crop_approval.html" style="color: white; margin: 0 20px; text-decoration: none; font-weight: bold;">Crop Approval</a>
+            <a href="sell_crop.html" style="color: white; margin: 0 20px; text-decoration: none; font-weight: bold;">Sell Crop</a>
+            <a href="crop_management.html" style="color: white; margin: 0 20px; text-decoration: none; font-weight: bold;">Crop Management</a>
+            <a href="expense_management.html" style="color: white; margin: 0 20px; text-decoration: none; font-weight: bold;">Expense Management</a>
+            <a href="user_management.html" style="color: white; margin: 0 20px; text-decoration: none; font-weight: bold;">User Management</a>
+            <a href="contact_response.html" style="color: white; margin: 0 20px; text-decoration: none; font-weight: bold;">Contact Response</a>
+            <a href="login.html" style="color: white; margin: 0 20px; text-decoration: none; font-weight: bold;">Logout</a>
+        </nav>
+    </header>
+    <main>
+        <div style="max-width: 1200px; margin: 50px auto; padding: 20px; background: rgba(255, 255, 255, 0.9); border-radius: 10px; box-shadow: 0 0 15px rgba(0,0,0,0.2);">
+            <h2 style="text-align: center; color: #2e7d32; font-size: 28px; margin-bottom: 20px;">User Management</h2>
+            <table style="width: 100%; border-collapse: collapse; margin-top: 20px;">
+                <thead>
+                    <tr>
+                        <th style="background: #375fee; color: white; padding: 12px; border: 1px solid #ccc; text-align: left; height: 48px;">Name</th>
+                        <th style="background: #375fee; color: white; padding: 12px; border: 1px solid #ccc; text-align: left; height: 48px;">Email</th>
+                        <th style="background: #375fee; color: white; padding: 12px; border: 1px solid #ccc; text-align: left; height: 48px;">Phone</th>
+                        <th style="background: #375fee; color: white; padding: 12px; border: 1px solid #ccc; text-align: left; height: 48px;">Address</th>
+                        <th style="background: #375fee; color: white; padding: 12px; border: 1px solid #ccc; text-align: left; height: 48px;">New Password</th>
+                        <th style="background: #375fee; color: white; padding: 12px; border: 1px solid #ccc; text-align: left; height: 48px;">Confirm Password</th>
+                        <th style="background: #375fee; color: white; padding: 12px; border: 1px solid #ccc; text-align: center; height: 48px;">Action</th>
+                    </tr>
+                </thead>
+                <tbody id="userTable">
+                    <tr style="height: 48px;">
+                        <td style="padding: 12px; border: 1px solid #ccc; vertical-align: middle;"><input type="text" value="Farmer John" style="width: 90%; padding: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; vertical-align: middle;"></td>
+                        <td style="padding: 12px; border: 1px solid #ccc; vertical-align: middle;"><input type="text" value="john@shantoagro.com" style="width: 90%; padding: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; vertical-align: middle;"></td>
+                        <td style="padding: 12px; border: 1px solid #ccc; vertical-align: middle;"><input type="text" value="01812345678" style="width: 90%; padding: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; vertical-align: middle;"></td>
+                        <td style="padding: 12px; border: 1px solid #ccc; vertical-align: middle;"><input type="text" value="Gazipur" style="width: 90%; padding: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; vertical-align: middle;"></td>
+                        <td style="padding: 12px; border: 1px solid #ccc; vertical-align: middle;"><input type="password" value="" style="width: 90%; padding: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; vertical-align: middle;"></td>
+                        <td style="padding: 12px; border: 1px solid #ccc; vertical-align: middle;"><input type="password" value="" style="width: 90%; padding: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; vertical-align: middle;"></td>
+                        <td style="padding: 12px; border: 1px solid #ccc; text-align: center; vertical-align: middle;"><button style="width: 80%; padding: 5px; background: #28a745; color: white; border: none; border-radius: 4px; cursor: pointer; box-sizing: border-box; height: 100%;">Update</button></td>
+                    </tr>
+                    <tr style="height: 48px;">
+                        <td style="padding: 12px; border: 1px solid #ccc; vertical-align: middle;"><input type="text" value="Shanto" style="width: 90%; padding: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; vertical-align: middle;"></td>
+                        <td style="padding: 12px; border: 1px solid #ccc; vertical-align: middle;"><input type="text" value="shanto@gmail.com" style="width: 90%; padding: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; vertical-align: middle;"></td>
+                        <td style="padding: 12px; border: 1px solid #ccc; vertical-align: middle;"><input type="text" value="01811690862" style="width: 90%; padding: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; vertical-align: middle;"></td>
+                        <td style="padding: 12px; border: 1px solid #ccc; vertical-align: middle;"><input type="text" value="Kotbari Road" style="width: 90%; padding: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; vertical-align: middle;"></td>
+                        <td style="padding: 12px; border: 1px solid #ccc; vertical-align: middle;"><input type="password" value="" style="width: 90%; padding: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; vertical-align: middle;"></td>
+                        <td style="padding: 12px; border: 1px solid #ccc; vertical-align: middle;"><input type="password" value="" style="width: 90%; padding: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; vertical-align: middle;"></td>
+                        <td style="padding: 12px; border: 1px solid #ccc; text-align: center; vertical-align: middle;"><button style="width: 80%; padding: 5px; background: #28a745; color: white; border: none; border-radius: 4px; cursor: pointer; box-sizing: border-box; height: 100%;">Update</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <script src="script.js"></script>
+    <footer style="background-color: #2a5c40; color: #fff; padding: 30px 0; font-family: Arial, sans-serif;">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between;">
+            <div style="flex: 1; min-width: 250px; padding: 10px 20px;">
+                <h3 style="color: #f8c537; font-size: 20px; margin-bottom: 15px;">Shanto Agro</h3>
+                <p style="line-height: 1.6; margin-bottom: 15px;">Providing high-quality agricultural products and services to support farmers and sustainable farming.</p>
+                <div>
+                    <a href="#" style="color: #f8c537; margin-right: 10px; text-decoration: none;">Privacy Policy</a>
+                    <a href="#" style="color: #f8c537; text-decoration: none;">Terms of Service</a>
+                </div>
+            </div>
+            <div style="flex: 1; min-width: 150px; padding: 10px 20px;">
+                <h3 style="color: #f8c537; font-size: 20px; margin-bottom: 15px;">Quick Links</h3>
+                <ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">
+                    <li><a href="/inventory" style="color: #fff; text-decoration: none;">Products</a></li>
+                    <li><a href="/about" style="color: #fff; text-decoration: none;">About Us</a></li>
+                    <li><a href="/forgot" style="color: #fff; text-decoration: none;">Contact</a></li>
+                </ul>
+            </div>
+            <div style="flex: 1; min-width: 250px; padding: 10px 20px;">
+                <h3 style="color: #f8c537; font-size: 20px; margin-bottom: 15px;">Contact Us</h3>
+                <ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">
+                    <li style="display: flex;">
+                        <span style="min-width: 70px; font-weight: bold;">Address:</span>
+                        <span>Kotbari, Cornilla</span>
+                    </li>
+                    <li style="display: flex;">
+                        <span style="min-width: 70px; font-weight: bold;">Phone:</span>
+                        <span>+880 1234 567890</span>
+                    </li>
+                    <li style="display: flex;">
+                        <span style="min-width: 70px; font-weight: bold;">Email:</span>
+                        <span>admin@shantoagro.com</span>
+                    </li>
+                    <li style="display: flex;">
+                        <span style="min-width: 70px; font-weight: bold;">Hours:</span>
+                        <span>Sat-Thr: 8:00 AM – 6:00 PM</span>
+                    </li>
+                </ul>
+            </div>
+            <div style="flex: 1; min-width: 150px; padding: 10px 20px;">
+                <h3 style="color: #f8c537; font-size: 20px; margin-bottom: 15px;">Follow Us</h3>
+                <div style="display: flex; gap: 10px;">
+                    <a href="#" style="color: #fff; text-decoration: none; background: #f8c537; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">FB</a>
+                    <a href="#" style="color: #fff; text-decoration: none; background: #f8c537; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">IG</a>
+                    <a href="#" style="color: #fff; text-decoration: none; background: #f8c537; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">YT</a>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid #3a6c50;">
+            <p style="margin: 0;">© 2025 <strong>Shanto Agro</strong>. All Rights Reserved.</p>
+        </div>
+    </footer>
+     <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: url('/Ripening-heads-rice-Oryza-sativa.webp') no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        main {
+            flex: 1;
+        }
+        button{background-color:#27a92d ;
+        color:white;}
+        button:hover {
+            background-color: #ff9500;
+            color: black;
+        }
+        a.hover{color: yellow;}
+    </style>
+</body>
+</html>
